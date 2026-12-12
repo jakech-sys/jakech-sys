@@ -1,69 +1,132 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16324F,100:2A9D8F&height=165&section=header&text=John%20Akech&fontSize=42&fontColor=ffffff&fontAlignY=40" alt="John Akech" />
-</p>
 
 <h1 align="center">John Akech</h1>
+
 <p align="center">
-  <strong>Infrastructure Engineering | Systems • Networking • Cybersecurity • Cloud</strong><br/>
-  Master of Science in Information Technology · Carnegie Mellon University Africa<br/>
+  <strong>Infrastructure Engineering | Cloud & Distributed Systems</strong>
+  <br/>
+  MSIT ’28 · Carnegie Mellon University Africa
+  <br/>
+  Mastercard Foundation Scholar
+  <br/>
   Kigali, Rwanda
 </p>
+
 <p align="center">
-  <a href="mailto:jakech@andrew.cmu.edu"><img src="https://img.shields.io/badge/Email-16324F?style=flat-square&logo=gmail&logoColor=white" alt="Email John Akech" /></a>
-  <a href="https://www.linkedin.com/in/john-akech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="https://github.com/jakech-sys?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2A9D8F?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+  <a href="mailto:jakech@andrew.cmu.edu">
+    <img src="https://img.shields.io/badge/Email-16324F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/john-akech">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/jakech-sys?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
 </p>
 
 ---
 
-## Professional Profile
+## About
 
-I am a Master of Science in Information Technology student at **Carnegie Mellon University Africa**, developing practical expertise in the design, administration, security, and operation of IT infrastructure across on-premises and cloud environments.
+I am a Master of Science in Information Technology (MSIT) candidate at **Carnegie Mellon University Africa**, graduating in 2028, and a Mastercard Foundation Scholar with a background in software engineering.
 
-My technical interests encompass **enterprise systems, computer networking, infrastructure cybersecurity, and cloud/platform engineering**. I combine academic study with structured hands-on laboratories to build competence in system configuration, fault diagnosis, technical documentation, and reliable service delivery.
+My academic and technical interests lie at the intersection of infrastructure engineering, cloud computing, and distributed systems. I am particularly interested in how computing systems are designed, interconnected, secured, scaled, and maintained under changing operational conditions.
 
-I am pursuing **Summer 2027 internship opportunities** that offer substantive experience in infrastructure engineering, IT operations, networking, cybersecurity, or cloud engineering.
+Through graduate coursework and hands-on experimentation, I am developing the technical depth and engineering judgment required to design, build, automate, secure, and operate dependable infrastructure across on-premises and cloud environments.
 
-**Portfolio principle:** Each project should demonstrate a defined objective, the implemented environment, verification evidence, troubleshooting decisions, and clearly identified next steps.
+This GitHub profile serves as a technical portfolio documenting my engineering projects, infrastructure laboratories, configurations, troubleshooting experiences, and continuous professional development.
 
-## Technical Competencies & Development Areas
+## Technical Focus
 
-| Engineering domain | Practical experience and development focus |
-| --- | --- |
-| **IT Infrastructure & Operating Systems** | Windows client and server environments, VirtualBox, Active Directory, DNS, user administration, Linux fundamentals, support troubleshooting |
-| **Computer Networking** | Network device roles, Cisco Packet Tracer topology design; progressing toward IP addressing, switching, routing, VLANs, and packet-level diagnostics |
-| **Infrastructure & Network Security** | Identity and access management, SSH and multi-factor authentication, access controls, system hardening, defensive monitoring, incident-response fundamentals |
-| **Cloud & Platform Operations** | Developing skills in AWS, Microsoft Azure, Linux administration, scripting, Git, Docker, Kubernetes, CI/CD, infrastructure as code, and observability |
+| Engineering Domain | Areas of Focus |
+|---|---|
+| **Infrastructure & Systems** | Linux, Windows Server, operating systems, virtualization, Active Directory, DNS, systems administration |
+| **Computer Networking** | TCP/IP, network architecture, switching, routing, VLANs, network troubleshooting |
+| **Infrastructure Security** | Identity and access management, authentication, access controls, system hardening, defensive monitoring |
+| **Cloud & Distributed Systems** | Cloud infrastructure, distributed architectures, scalability, availability, fault tolerance |
+| **DevOps & Platform Engineering** | Automation, version control, containers, CI/CD, infrastructure as code, observability |
 
-These categories describe a combination of **documented lab experience and areas of active professional development**. Technologies under development should not be interpreted as claims of production experience.
+## Practical Experience & Development
+
+### Laboratory Experience
+
+- Virtualized Windows client and server environments
+- Active Directory, DNS, and user administration
+- Network topology design using Cisco Packet Tracer
+- Linux fundamentals and system troubleshooting
+
+### Current Learning & Development
+
+- Linux administration and shell scripting
+- TCP/IP, routing, switching, and network diagnostics
+- AWS and Microsoft Azure infrastructure
+- Git and infrastructure automation
+- Docker and Kubernetes
+- Continuous integration and continuous delivery
+- Infrastructure as Code
+- Monitoring and observability
+
+These areas represent a combination of laboratory experience, academic study, and ongoing technical development rather than claims of production-level expertise.
 
 ## Engineering Methodology
 
-I use a structured, evidence-driven approach to technical work:
+I approach technical work through a structured, evidence-driven process:
 
-**Understand → Design → Configure → Test → Troubleshoot → Verify → Document → Improve**
+**Understand → Design → Implement → Test → Troubleshoot → Verify → Document → Improve**
 
-My emphasis is on understanding system dependencies, investigating failures methodically, validating outcomes, recording decisions, and producing documentation that other engineers can reproduce.
+My approach emphasizes:
+
+- Understanding systems from first principles
+- Identifying dependencies and architectural trade-offs
+- Investigating failures systematically
+- Validating configurations and operational behavior
+- Integrating security throughout the system lifecycle
+- Producing reproducible technical documentation
+
+## Portfolio Standards
+
+My repositories aim to document:
+
+- Engineering objectives and problem definitions
+- System architecture and infrastructure design
+- Implementation procedures and configurations
+- Testing methods and verification evidence
+- Troubleshooting and technical decisions
+- Limitations, lessons learned, and potential improvements
+
+The objective is to demonstrate not only whether a system works, but also how it works, why particular decisions were made, and how the implementation can be reproduced.
 
 ## Education
 
-**Carnegie Mellon University Africa** — Kigali, Rwanda  
-Master of Science in Information Technology · *Expected 2028*
+**Carnegie Mellon University Africa**  
+Master of Science in Information Technology (MSIT)  
+Expected graduation: 2028  
+Mastercard Foundation Scholar
 
-**African Leadership University** — Kigali, Rwanda  
-Bachelor of Science in Software Engineering · *January 2023 – July 2026*
+**African Leadership University**  
+Bachelor of Science in Software Engineering  
+January 2023 – July 2026
 
-## Professional Interests & Opportunities
+## Professional Opportunities
 
-I am interested in infrastructure-focused internships and early-career roles involving **systems administration, enterprise networking, technical operations, defensive cybersecurity, cloud infrastructure, and platform reliability**.
+I am seeking **Summer 2027 internship opportunities** in:
 
-My professional objective is to develop broad engineering capability across traditional enterprise infrastructure and modern cloud environments, with security and operational reliability integrated throughout.
+- Infrastructure and platform engineering
+- Cloud engineering
+- Systems administration and technical operations
+- Computer networking
+- Infrastructure and network security
+- Site reliability engineering
+
+I welcome opportunities to collaborate, exchange technical knowledge, and contribute to meaningful engineering projects.
+
+---
 
 <p align="center">
-  <strong>Available for Summer 2027 internship consideration</strong><br/>
   <a href="mailto:jakech@andrew.cmu.edu">Email</a> ·
   <a href="https://www.linkedin.com/in/john-akech">LinkedIn</a> ·
   <a href="https://github.com/jakech-sys?tab=repositories">Engineering Repositories</a>
 </p>
 
-<p align="center"><sub>Infrastructure Engineering · Technical Discipline · Evidence-Based Problem Solving</sub></p>
+<p align="center">
+  <sub>Infrastructure Engineering · Reliability · Security · Reproducibility</sub>
+</p>
