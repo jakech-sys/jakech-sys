@@ -6,8 +6,6 @@
   <br/>
   MSIT ’28 · Carnegie Mellon University Africa
   <br/>
-  Mastercard Foundation Scholar
-  <br/>
   Kigali, Rwanda
 </p>
 
